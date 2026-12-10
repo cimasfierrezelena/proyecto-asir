@@ -1,59 +1,41 @@
-
----
-
-# Primera evaluación · Partes D y E
-
-> Pega este bloque **al final** de tu `empresas.md`. Sustituye cada `…` por tu respuesta.
+## Primera evaluación · Partes D y E
 
 ## Parte D · Organización de una empresa
 
-Elige una empresa: TecnoTienda, RedesMancha o Aplicaciones Centro. Usa solo la descripción de «Los casos», al principio de este archivo.
+**Empresa elegida:** TecnoTienda
 
-**Empresa elegida:** …
-
-Escribe todas sus áreas. Añade las filas que necesites y no inventes departamentos que no aparecen en el caso. Si hiciste el organigrama opcional, puedes aprovecharlo.
-
-| Área o departamento | Personal responsable (quién y cuántas personas) | Funciones principales |
+| Área o departamento | Personal responsable | Funciones principales |
 |---|---|---|
-| … | … | … |
-| … | … | … |
-| … | … | … |
-| … | … | … |
+| Dirección | 1 propietaria | Dirige la tienda, elige proveedores y fija los precios. |
+| Ventas y atención al cliente | 2 dependientes | Atienden a los clientes, venden productos y recogen equipos para reparar. |
+| Taller técnico | 1 técnico | Realiza reparaciones y mantenimiento de ordenadores. |
+| Administración y gestión web | 1 administrativa | Gestiona los pedidos de la web, las facturas y los pagos. |
 
-**D1. ¿Quién dirige o coordina el trabajo de la empresa?**
+**D1. ¿Quién dirige y coordina la empresa?**
 
-Respuesta: …
+La propietaria es quien dirige y coordina la empresa, toma las decisiones y organiza el trabajo.
 
-**D2. Pon un ejemplo de cómo colaboran dos áreas para atender a un cliente. Di qué hace cada una.**
+**D2. Explica cómo se relacionan dos áreas de la empresa.**
 
-Respuesta: …
+Los dependientes atienden al cliente y recogen su ordenador para repararlo. Después, el técnico del taller revisa el equipo y realiza la reparación.
 
-## Parte E · Necesidades más demandadas
+## Parte E · Análisis de necesidades
 
-Cinco empresas de la zona dicen qué necesitan. Los datos son ficticios.
+**E1. Número de empresas que tienen cada necesidad:**
 
-| Empresa | Necesidades informáticas |
-|---|---|
-| Comercio | Red wifi y copias de seguridad |
-| Clínica | Seguridad informática y copias de seguridad |
-| Academia | Red wifi y mantenimiento |
-| Asesoría | Acceso remoto y copias de seguridad |
-| Taller | Red wifi y mantenimiento |
+| Necesidad | Número de empresas |
+|---|---:|
+| Red wifi | 3 |
+| Copias de seguridad | 3 |
+| Seguridad informática | 1 |
+| Mantenimiento | 2 |
+| Acceso remoto | 1 |
 
-**E1. ¿En cuántas empresas aparece cada necesidad?**
+**E2. ¿Qué necesidades aparecen más veces?**
 
-| Necesidad informática | Número de empresas |
-|---|---|
-| Red wifi | … |
-| Copias de seguridad | … |
-| Seguridad informática | … |
-| Mantenimiento | … |
-| Acceso remoto | … |
+La red wifi y las copias de seguridad.
 
-**E2. ¿Cuáles son las dos necesidades más demandadas en este grupo de empresas?**
+**E3. ¿Por qué?**
 
-Respuesta: …
+Porque ambas necesidades aparecen en 3 empresas, siendo las que más se repiten en el grupo.
 
-**E3. Justifica tu respuesta con los números de E1.**
-
-Respuesta: …
