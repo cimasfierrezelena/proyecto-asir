@@ -1,6 +1,5 @@
 # proyecto-asir- Papelería Cimas
 Documentación del proyecto de PIMA (1º ASIR)
-
 Es una pequeña empresa de 8 empleados que vende material de oficina. Tiene una oficina con 6 ordenadores, una impresora compartida y un servidor pequeño donde guardan facturas y pedidos.
 
 Problemas informáticos:
